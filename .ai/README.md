@@ -16,7 +16,7 @@
 | `adr/NNNN-<題>.md` | 設計判断の記録（ADR）。書き方は `adr/README.md` |
 | `reviews/NNNN-<題>.md` | 設計・コードのレビュー（重大・中・軽微） |
 | `mvp.md` | MVP の定義（中心の体験・M1 の機能・入れない機能。マスターが確かめる） |
-| `brief-map.md` | ブリーフの節ごとの対応（機能か「入れない」と理由） |
+| `brief-map.md` | ブリーフの節ごとの対応（`.ai/brief-map.md`。`.ai/brief.md` の見出しごとに F-NN か「入れない」と理由） |
 | `INDEX.md` | 参照の地図（知りたいこと → 図 → 文書の節） |
 | `diagrams/<種類>-<名前>.md` | 図（Mermaid。対応する FR・ADR と「確かめた M」） |
 | `gaps.md` | 持ち越しの一覧（G-NNN・仕分け・向かう M・理由・出どころ） |
