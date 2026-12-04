@@ -25,11 +25,12 @@
 | 台本（形式・生成・管理） | `diagrams/usecase.md`（UC-04・UC-11〜UC-13）・`diagrams/component.md` | `mvp.md` F-02・F-03・F-04 |
 | 録音と品質チェック | `diagrams/usecase.md`（UC-05・UC-06・UC-14・UC-15） | `mvp.md` F-05・F-06・`gaps.md` G-005 |
 | 声の設定と合成 | `diagrams/component.md`（Voice Profile・合成と記録・Adapter） | `mvp.md` F-07・F-08 |
-| GPU サーバーの守り | `diagrams/component.md`（LAN の中だけの枠） | `mvp.md` F-07・`gaps.md` G-001・`triage.md` 仕分け 1 の K-005 |
+| GPU サーバーの守り | `diagrams/component.md`（LAN の中だけの枠） | 常駐の合成は `mvp.md` F-07・`gaps.md` G-001。F-01 の試行で参照音声を渡す経路は `security.md`「F-01 の試行で参照音声を GPU サーバーへ渡す経路」・`gaps.md` G-009・G-010 |
+| セキュリティの守り（声のデータ・経路） | `diagrams/component.md`・`diagrams/usecase.md`（UC-20 → UC-19） | `security.md` |
 | 共通 API と BONUS からの呼び出し | `diagrams/usecase.md`（UC-18）・`diagrams/component.md`（共通 API） | `mvp.md` F-09・`gaps.md` G-002 |
 | 通知・モデル更新の運用 | — | `gaps.md` G-006 |
 | マスターに聞くこと・決まったこと | — | `open-questions.md` |
-| 持ち越し（暫定・後回し・決定） | — | `gaps.md`（G-001〜G-008） |
+| 持ち越し（暫定・後回し・決定） | — | `gaps.md`（G-001〜G-010） |
 | 仕分けの結果 | — | `triage.md`（最新の回が上） |
 | 決定の記録 | — | `adr/README.md`（書き方）・ADR-0001（`adr/0001-voice-data-processing.md`） |
 | 変更の単位 | — | `tickets/` |
