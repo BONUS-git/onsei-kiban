@@ -9,8 +9,9 @@
 ## 範囲
 
 - 書く: `.ai/mvp.md`・`.ai/open-questions.md`（とこのチケット）
-- ほかの文書（`INDEX.md`・`brief-map.md`・`roadmap.md`・ADR・`.ai/status.md`）は変えない
-- 技術の選定（モデル・方式・形式・ポート）は決めない。ADR は後の段階で書く
+- 書く: `.ai/adr/0001-voice-data-processing.md`（OQ-001 の決定。声のデータを処理する場所）
+- ほかの文書（`INDEX.md`・`brief-map.md`・`roadmap.md`・ほかの ADR・`.ai/status.md`）は変えない
+- 技術の選定（モデル・方式・形式・ポート）は決めない。その ADR は F-01 の結果をもとに後の段階で書く
 
 ## 受け入れ確認
 
@@ -21,7 +22,7 @@
 - [x] 入れない機能のそれぞれに、理由と出どころの見出しがある
 - [x] 声のデータの置き場をレポジトリの外とする前提が、`[assumed]` 付きの一文で書かれている
 - [x] `.ai/mvp.md` に、モデル・方式・形式・ポートを決めた記述がない
-- [x] `.ai/open-questions.md` の一覧の表で、`OQ-NNN` と `要回答` が同じ行にあり、各本文（`### OQ-NNN — <題>`）に質問・暫定・影響の範囲がある
-- [x] 要回答の暫定が `.ai/mvp.md` の該当箇所に `[assumed]` で書かれ、OQ の番号を指している
+- [x] 各 OQ が `.ai/open-questions.md` の一覧の表と本文（`### OQ-NNN — <題>`）にあり、決定の OQ は答えの要点・日付・関係する ADR を持つ
+- [x] 決定した OQ の内容が `.ai/mvp.md` の該当箇所に反映され、OQ の番号（ADR があればその番号）を指している
 - [x] 追加・変更したファイルに、個人情報・認証情報・実在の人や団体・絶対パスがない
 - [x] `sh scripts/check.sh` が `check: ok` を出す
