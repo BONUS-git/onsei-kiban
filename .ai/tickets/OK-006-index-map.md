@@ -1,4 +1,4 @@
-# OK-006 地図 .ai/INDEX.md を作る（K-001）
+# OK-006 地図 .ai/INDEX.md を作る（K-001・G-008）
 状態: done
 M: M1
 種類: 地図と図
