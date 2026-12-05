@@ -36,4 +36,4 @@
   Mac の標準の録音の形式 `.m4a`・`.aiff`・`.caf` を含む）と `VoiceAssets/` を置き、`scripts/check.sh` がレポジトリにそれらが
   追跡されていないことを確かめる（`scripts/check-voice-assets.sh`。テストは `scripts/test-check-voice-assets.sh`）
 - GPU サーバーの上の置き場は `.ai/security.md` の「F-01 の試行で参照音声を GPU サーバーへ渡す経路」の 3 のとおり
-- `.ai/mvp.md` の「前提」の「声のデータの置き場」の `[assumed]` をこの ADR への参照にする直しは `.ai/gaps.md` の G-011
+- `.ai/mvp.md` の「前提」の「声のデータの置き場」は、この ADR を参照する（`.ai/gaps.md` の G-011）
