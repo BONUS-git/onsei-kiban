@@ -10,3 +10,16 @@ build/
 coverage/
 *.log
 .DS_Store
+
+# 声のデータはレポジトリの外（ADR-0003）
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aiff
+*.aif
+*.caf
+*.ogg
+*.opus
+*.aac
+VoiceAssets/
