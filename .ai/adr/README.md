@@ -16,3 +16,11 @@ ADR は 1 つに決定 1 つ、題は 40 字まで。前の決定を変えると
 ## 代わりの案（選ばなかった理由）
 ## 影響
 ```
+
+## 一覧
+
+| ADR | 題 | 状態 |
+|---|---|---|
+| `.ai/adr/0001-voice-data-processing.md` | 声のデータは Mac と自前の GPU サーバーで処理する | 採用 |
+| `.ai/adr/0002-python-core-cli-api.md` | Mac の Python の本体 1 つで CLI と API を出す | 採用 |
+| `.ai/adr/0003-voice-assets-outside-repo.md` | 声のデータの置き場はレポジトリの外にする | 採用 |
