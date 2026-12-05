@@ -34,7 +34,7 @@
 | 仕分けの結果 | — | `.ai/triage.md`（最新の回が上） |
 | 決定の記録 | — | `.ai/adr/README.md`（書き方）・ADR-0001（`.ai/adr/0001-voice-data-processing.md`。声のデータを処理する場所）・ADR-0003（`.ai/adr/0003-voice-assets-outside-repo.md`。声のデータの置き場） |
 | 段階の評価とレビュー（指摘と行き先） | — | `.ai/reviews/0001-phase-evaluation-2026-12-05.md`（2026-12-05 の段階の評価。R-001〜R-011） |
-| 変更の単位 | — | `.ai/tickets/` |
+| 変更の単位 | — | `.ai/tickets/`（gaps の行を受け持つチケットは題に G-NNN を持つ。M1 の行と受け持つチケットの対応は `.ai/tickets/OK-011-gaps-tickets.md` の「M1 の gaps の行と受け持つチケット」） |
 | 進捗 | — | `.ai/status.md`（秘書が書く） |
 | 文書の一覧と役割 | — | `.ai/README.md` |
 
